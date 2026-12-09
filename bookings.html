@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حجوزاتي — Clipper</title>
+<meta name="description" content="مواعيدك الجاية في Clipper.">
+<meta name="theme-color" content="#14110E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110E'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='bold' fill='%23E9A13B' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="bookings">
+<div class="pole"></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><b>CLIPPER</b><i></i><span>احجز حلاقك</span></a>
+    <nav class="main">
+      <a href="index.html">الحلاقين</a>
+      <a class="on" href="bookings.html">حجوزاتي</a>
+      <a class="btn-call" href="https://wa.me/201063705088" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20z"/></svg>
+        <span>واتساب</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding:44px 0 70px;max-width:820px">
+  <div class="sec-head" style="margin-bottom:26px">
+    <div>
+      <h2>حجوزاتي</h2>
+      <p>كل المواعيد اللي حجزتها من المتصفح ده.</p>
+    </div>
+  </div>
+
+  <div id="list"></div>
+
+  <div id="empty" hidden>
+    <div class="empty" style="border:1px dashed var(--line);border-radius:var(--r);padding:56px 20px;text-align:center">
+      <b style="font-size:18px">مفيش حجوزات لسه</b>
+      <p style="color:var(--muted);margin:8px 0 20px">اختار فرع واحجز أول ميعاد.</p>
+      <a class="btn-call" href="index.html" style="text-decoration:none">شوف الفروع</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="legal">
+      <span>© <span id="year">2026</span> Clipper — نموذج عرض</span>
+      <span>البيانات محفوظة على المتصفح بس</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
